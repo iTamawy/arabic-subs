@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-subs"
+version = "0.1.0"
+description = "Arabic subtitle PNG rendering for vertical video (TikTok/Reels/Shorts) with correct shaping and mixed Arabic/Latin lines"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["Pillow>=9.2"]
+keywords = ["arabic", "subtitles", "pillow", "rtl", "video", "tiktok"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Multimedia :: Video",
+    "Natural Language :: Arabic",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
